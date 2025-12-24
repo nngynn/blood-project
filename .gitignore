@@ -1,0 +1,10 @@
+# Bỏ qua các file model nặng
+*.pt
+*.pth
+*.onnx
+
+# Bỏ qua các file rác hệ thống
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints
